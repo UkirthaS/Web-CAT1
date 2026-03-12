@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Study Planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📚 Smart Study Planner</h1>
+
+<button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+
+<!-- Progress Bar -->
+<h3>Study Progress</h3>
+<div class="progress-bar">
+<div id="progress"></div>
+</div>
+
+<!-- Task Form -->
+<div class="form">
+
+<input type="text" id="subject" placeholder="Subject">
+
+<input type="text" id="topic" placeholder="Topic to Study">
+
+<input type="date" id="date">
+
+<select id="priority">
+<option value="High">High Priority</option>
+<option value="Medium">Medium Priority</option>
+<option value="Low">Low Priority</option>
+</select>
+
+<button onclick="addTask()">Add Study Task</button>
+
+</div>
+
+<h2>📖 Study Tasks</h2>
+
+<ul id="taskList"></ul>
+
+<!-- Daily Goal -->
+
+<h3>🎯 Daily Study Goal</h3>
+
+<input type="number" id="goal" placeholder="Number of tasks">
+
+<button onclick="setGoal()">Set Goal</button>
+
+<p id="goalStatus"></p>
+
+<!-- Pomodoro Timer -->
+
+<h3>⏱ Study Timer</h3>
+
+<input type="number" id="studyTime" placeholder="Enter time in minutes">
+
+<p id="timer">00:00</p>
+
+<button onclick="startTimer()">Start</button>
+<button onclick="stopTimer()">Stop</button>
+<button onclick="resetTimer()">Reset</button>
+
+<!-- Motivational Quotes -->
+
+<h3>🧠 Study Motivation</h3>
+
+<p id="quote"></p>
+
+<button onclick="newQuote()">Motivate Me</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+body{
+font-family: Arial;
+margin:0;
+padding:0;
+background: linear-gradient(120deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+background-size:400% 400%;
+animation: gradientMove 10s infinite alternate;
+}
+
+@keyframes gradientMove{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+.container{
+width:550px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+h1{
+color:#6a11cb;
+}
+
+input,select{
+width:90%;
+padding:10px;
+margin:8px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+background:#6a11cb;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:8px;
+cursor:pointer;
+margin:5px;
+}
+
+button:hover{
+background:#2575fc;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:#f1f1f1;
+margin:10px 0;
+padding:12px;
+border-radius:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+animation:fadeIn 0.4s;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(-10px);}
+to{opacity:1;}
+}
+
+.completed{
+text-decoration:line-through;
+color:gray;
+}
+
+.delete{
+background:red;
+}
+
+.progress-bar{
+width:100%;
+height:20px;
+background:#ddd;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+#progress{
+height:100%;
+width:0%;
+background:linear-gradient(90deg,#6a11cb,#2575fc);
+border-radius:10px;
+}
+
+.dark{
+background:#121212;
+color:white;
+}
+
+.dark .container{
+background:#1e1e1e;
+color:white;
+}
